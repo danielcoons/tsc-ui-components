@@ -712,6 +712,8 @@
 			</Item>
 			<Item Name="button-file explore.ctl" Type="VI" URL="../controls/Boolean/button-file explore.ctl"/>
 			<Item Name="checkbox(30x30).ctl" Type="VI" URL="../controls/Boolean/checkbox(30x30).ctl"/>
+			<Item Name="checkbox(24x24).ctl" Type="VI" URL="../controls/Boolean/checkbox(24x24).ctl"/>
+			<Item Name="checkbox(12x12).ctl" Type="VI" URL="../controls/Boolean/checkbox(12x12).ctl"/>
 			<Item Name="close-dark.ctl" Type="VI" URL="../controls/Boolean/close-dark.ctl"/>
 			<Item Name="close-white.ctl" Type="VI" URL="../controls/Boolean/close-white.ctl"/>
 			<Item Name="dark light--switch.ctl" Type="VI" URL="../controls/Boolean/dark light--switch.ctl"/>
