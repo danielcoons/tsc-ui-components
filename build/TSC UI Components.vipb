@@ -1,15 +1,15 @@
-<VI_Package_Builder_Settings Version="2020.1" Created_Date="2025-12-04 21:08:48" Modified_Date="2026-03-19 15:59:05" Creator="Daniel Coons" Comments="" ID="c6cfdde721dc2cb6775cca50d770e58b">
+<VI_Package_Builder_Settings Version="2020.1" Created_Date="2026-12-07 12:57:25" Modified_Date="2026-12-07 12:57:40" Creator="Daniel" Comments="" ID="e2f752b2525a23c1ab30afb87b503fbe">
   <Library_General_Settings>
     <Package_File_Name>TSC_lib_TSC_UI_Components</Package_File_Name>
-    <Library_Version>2.1.0.2</Library_Version>
+    <Library_Version>2.2.0.1</Library_Version>
     <Auto_Increment_Version>false</Auto_Increment_Version>
     <Library_Source_Folder>..\controls</Library_Source_Folder>
-    <Library_Output_Folder>.</Library_Output_Folder>
+    <Library_Output_Folder>..\_vip</Library_Output_Folder>
     <Company_Name>TSC</Company_Name>
     <Library_Summary/>
     <Library_License/>
-    <Package_LabVIEW_Version>18.0 (64-bit)</Package_LabVIEW_Version>
-    <Community_Edition>false</Community_Edition>
+    <Package_LabVIEW_Version>18.0</Package_LabVIEW_Version>
+    <Community_Edition>true</Community_Edition>
     <Package_Icon>00000D7E002800000C9A00000400000200020022002200080000000000FFFFFF00FF80000000FFFFFFFFFFFF0000FFFFFFFFCCCC0000FFFFFFFF99990000FFFFFFFF66660000FFFFFFFF33330000FFFFFFFF00000000FFFFCCCCFFFF0000FFFFCCCCCCCC0000FFFFCCCC99990000FFFFCCCC66660000FFFFCCCC33330000FFFFCCCC00000000FFFF9999FFFF0000FFFF9999CCCC0000FFFF999999990000FFFF999966660000FFFF999933330000FFFF999900000000FFFF6666FFFF0000FFFF6666CCCC0000FFFF666699990000FFFF666666660000FFFF666633330000FFFF666600000000FFFF3333FFFF0000FFFF3333CCCC0000FFFF333399990000FFFF333366660000FFFF333333330000FFFF333300000000FFFF0000FFFF0000FFFF0000CCCC0000FFFF000099990000FFFF000066660000FFFF000033330000FFFF000000000000CCCCFFFFFFFF0000CCCCFFFFCCCC0000CCCCFFFF99990000CCCCFFFF66660000CCCCFFFF33330000CCCCFFFF00000000CCCCCCCCFFFF0000CCCCCCCCCCCC0000CCCCCCCC99990000CCCCCCCC66660000CCCCCCCC33330000CCCCCCCC00000000CCCC9999FFFF0000CCCC9999CCCC0000CCCC999999990000CCCC999966660000CCCC999933330000CCCC999900000000CCCC6666FFFF0000CCCC6666CCCC0000CCCC666699990000CCCC666666660000CCCC666633330000CCCC666600000000CCCC3333FFFF0000CCCC3333CCCC0000CCCC333399990000CCCC333366660000CCCC333333330000CCCC333300000000CCCC0000FFFF0000CCCC0000CCCC0000CCCC000099990000CCCC000066660000CCCC000033330000CCCC0000000000009999FFFFFFFF00009999FFFFCCCC00009999FFFF999900009999FFFF666600009999FFFF333300009999FFFF000000009999CCCCFFFF00009999CCCCCCCC00009999CCCC999900009999CCCC666600009999CCCC333300009999CCCC0000000099999999FFFF000099999999CCCC0000999999999999000099999999666600009999999933330000999999990000000099996666FFFF000099996666CCCC0000999966669999000099996666666600009999666633330000999966660000000099993333FFFF000099993333CCCC0000999933339999000099993333666600009999333333330000999933330000000099990000FFFF000099990000CCCC000099990000999900009999000066660000999900003333000099990000000000006666FFFFFFFF00006666FFFFCCCC00006666FFFF999900006666FFFF666600006666FFFF333300006666FFFF000000006666CCCCFFFF00006666CCCCCCCC00006666CCCC999900006666CCCC666600006666CCCC333300006666CCCC0000000066669999FFFF000066669999CCCC0000666699999999000066669999666600006666999933330000666699990000000066666666FFFF000066666666CCCC0000666666669999000066666666666600006666666633330000666666660000000066663333FFFF000066663333CCCC0000666633339999000066663333666600006666333333330000666633330000000066660000FFFF000066660000CCCC000066660000999900006666000066660000666600003333000066660000000000003333FFFFFFFF00003333FFFFCCCC00003333FFFF999900003333FFFF666600003333FFFF333300003333FFFF000000003333CCCCFFFF00003333CCCCCCCC00003333CCCC999900003333CCCC666600003333CCCC333300003333CCCC0000000033339999FFFF000033339999CCCC0000333399999999000033339999666600003333999933330000333399990000000033336666FFFF000033336666CCCC0000333366669999000033336666666600003333666633330000333366660000000033333333FFFF000033333333CCCC0000333333339999000033333333666600003333333333330000333333330000000033330000FFFF000033330000CCCC000033330000999900003333000066660000333300003333000033330000000000000000FFFFFFFF00000000FFFFCCCC00000000FFFF999900000000FFFF666600000000FFFF333300000000FFFF000000000000CCCCFFFF00000000CCCCCCCC00000000CCCC999900000000CCCC666600000000CCCC333300000000CCCC0000000000009999FFFF000000009999CCCC0000000099999999000000009999666600000000999933330000000099990000000000006666FFFF000000006666CCCC0000000066669999000000006666666600000000666633330000000066660000000000003333FFFF000000003333CCCC0000000033339999000000003333666600000000333333330000000033330000000000000000FFFF000000000000CCCC0000000000009999000000000000666600000000000033330000EEEE000000000000DDDD000000000000BBBB000000000000AAAA0000000000008888000000000000777700000000000055550000000000004444000000000000222200000000000011110000000000000000EEEE000000000000DDDD000000000000BBBB000000000000AAAA0000000000008888000000000000777700000000000055550000000000004444000000000000222200000000000011110000000000000000EEEE000000000000DDDD000000000000BBBB000000000000AAAA0000000000008888000000000000777700000000000055550000000000004444000000000000222200000000000011110000EEEEEEEEEEEE0000DDDDDDDDDDDD0000BBBBBBBBBBBB0000AAAAAAAAAAAA0000888888888888000077777777777700005555555555550000444444444444000022222222222200001111111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002D2D2D2D2D5781572D5757815D2D2D5D5D81332D2D2D2D2D000000000000002D2D2D2D2D2D5D5781575D8157818133FC575781332D2D2D2D2D0000000000002D2D2D2D2D2D81FCFC575D572D2DFC33812D2D81572D2D2D2D2D0000000000002D2D2D2D2D57812D81575D812D578133FC333381332D2D2D2D2D0000000000002D2D2D2D2D2D818181575D8181813333818181572D2D2D2D2D2D0000000000002D2D2D2D2D2D2D2D2D2D5D572D2D2D33812D2D2D2D2D2D2D2D2D0000000000002D2D2D2D2D2D2D2D2D2D57572D2D2D33812D2D2D2D2D2D2D2D0000000000000000000000F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F600000000000000F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6000000000000F6F8565656565656565656565656FAF6F6F6F6F65050F8F6F6F6000000000000F656F8F8F8F8F8F8F8F8F8F8F8F8562BF6F6F65074747450F6F6000000000000F656F8F8F8F8F8F8F8F8F8F8F8F8562BF6F6F67474747450F6F6000000000000F656565656565656565656565656FA2BF6F6F65074747450F6F6000000000000F6F62B2B2B2B2B2B2B2B2B2B2B2B2BF6F6F6F62B7474502BF6F6000000000000F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F62BF6F6F6F6000000000000F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6000000000000F6F6F6F6F6F62BF6F6F6F6F6F6F62BF6F6F6F62B5074502BF6F6000000000000F6F6F6F62B7F7F55F6F6F6F64F7F7F4FF6F6F65074747450F6F6000000000000F6F6F6F67979557F2BF6F6F679555579F6F6F67474747450F6F6000000000000F6F6F62B7F4FF67F55F6F62B7F2B2B7F2BF6F65074747450F6F6000000000000F6F6F64F7F2BF67979F6F6557FF62B7F4FF6F62B505050F6F6F6000000000000F6F6F65579F6F6557FF6F67979F6F67955F6F6F6F6F6F6F6F6F6000000000000F6F6F67955F6F62B7F4F2B7F4FF6F65579F6F6F6F6F6F6F6F6F6000000000000F6F6557F2BF6F6F67955557FF6F6F62B7F55F62B79F6F6F6F6F6000000000000F62B7F55F6F6F6F6557F7F55F6F6F6F6557F797F79F6F6F6F6F6000000000000002B79F6F6F6F6F6F65555F6F6F6F6F6F62B5555F6F6F6F6F60000000000000000F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F6F600000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000FFFFFF01FFFFFF81FFFFFF81FFFFFF81FFFFFF81FFFFFF81FFFFFF001FFFFF01FFFFFF81FFFFFF81FFFFFF81FFFFFF81FFFFFF81FFFFFF81FFFFFF81FFFFFF81FFFFFF81FFFFFF81FFFFFF81FFFFFF81FFFFFF81FFFFFF81FFFFFF81FFFFFF81FFFFFF80FFFFFF00FFFFFF00000000000000000002900000012000000020000000D01000000000100000000000A000000080000000000240024002900000012000000020000000D00FAFAFA00010000000000100000001000000002002300000000000000000023002900000012000000020000000D00FFFFFF00010000000000100000001000000002002200010001000100010022002900000012000000020000000D00FAFAFA00010000000000100000001000000002000000240024002400240000002900000012000000020000000D00F8F8F800010000000000100000001000000002000100230023002300230001</Package_Icon>
     <Product_Name>TSC UI Components</Product_Name>
     <Was_Built>true</Was_Built>
@@ -178,7 +178,6 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
       <close_labview_before_install>false</close_labview_before_install>
       <restart_labview_after_install>false</restart_labview_after_install>
       <skip_mass_compile_after_install>false</skip_mass_compile_after_install>
-      <install_into_global_environment>false</install_into_global_environment>
     </LabVIEW>
     <VI_Docs>
       <Edit_VI_Description>false</Edit_VI_Description>
@@ -206,7 +205,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
       <Description/>
       <Synchronization_Info>
         <Synchronyze_with_Directory>false</Synchronyze_with_Directory>
-        <Synchronize_Directory_Path>.</Synchronize_Directory_Path>
+        <Synchronize_Directory_Path>..\_vip</Synchronize_Directory_Path>
       </Synchronization_Info>
       <Items_Data>
         <Type>Sub Palette</Type>
@@ -362,7 +361,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
         <Path>..\controls\top-level app.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>2ADB5F4D79BC66AB82181617512F70AA</GUID>
+      <GUID>5E76BFAC2FC3AB5986074CC4C4262D4C</GUID>
     </Controls_Palette_Data>
     <Controls_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -381,7 +380,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
       <Description/>
       <Synchronization_Info>
         <Synchronyze_with_Directory>false</Synchronyze_with_Directory>
-        <Synchronize_Directory_Path>Boolean</Synchronize_Directory_Path>
+        <Synchronize_Directory_Path>..\_vip\Boolean</Synchronize_Directory_Path>
       </Synchronization_Info>
       <Items_Data>
         <Type>Item</Type>
@@ -579,7 +578,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
         <Path>..\controls\Boolean\radio buttons (tsc).ctl</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>D4E7796DD3D7518816744BF60E65F823</GUID>
+      <GUID>416764329198078E4613E8127F1D1E06</GUID>
     </Controls_Palette_Data>
     <Controls_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -598,7 +597,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
       <Description/>
       <Synchronization_Info>
         <Synchronyze_with_Directory>false</Synchronyze_with_Directory>
-        <Synchronize_Directory_Path>Data Containers</Synchronize_Directory_Path>
+        <Synchronize_Directory_Path>..\_vip\Data Containers</Synchronize_Directory_Path>
       </Synchronization_Info>
       <Items_Data>
         <Type>Item</Type>
@@ -712,7 +711,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
         <Path>..\controls\Data Containers\variant control (tsc).ctl</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>9E89EC18019B209EB2A8DA12666B3F41</GUID>
+      <GUID>9DD634075FD71279E1032408EE6703AB</GUID>
     </Controls_Palette_Data>
     <Controls_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -731,7 +730,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
       <Description/>
       <Synchronization_Info>
         <Synchronyze_with_Directory>false</Synchronyze_with_Directory>
-        <Synchronize_Directory_Path>Graph</Synchronize_Directory_Path>
+        <Synchronize_Directory_Path>..\_vip\Graph</Synchronize_Directory_Path>
       </Synchronization_Info>
       <Items_Data>
         <Type>Item</Type>
@@ -775,7 +774,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
         <Path>..\controls\Graph\waveform xy graph (tsc).ctl</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>14BBF405FF6ECB513F3C161D85D9CE25</GUID>
+      <GUID>D1A8AA7AF79AA9B2D8A9E776B03343EA</GUID>
     </Controls_Palette_Data>
     <Controls_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -794,7 +793,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
       <Description/>
       <Synchronization_Info>
         <Synchronyze_with_Directory>false</Synchronyze_with_Directory>
-        <Synchronize_Directory_Path>IO</Synchronize_Directory_Path>
+        <Synchronize_Directory_Path>..\_vip\IO</Synchronize_Directory_Path>
       </Synchronization_Info>
       <Items_Data>
         <Type>Item</Type>
@@ -838,7 +837,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
         <Path>..\controls\IO\visa resource (tsc).ctl</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>77BF3B88C7AA509E430FE55F2424BBC9</GUID>
+      <GUID>69576E8EB826FC2A173096345166AC75</GUID>
     </Controls_Palette_Data>
     <Controls_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -857,7 +856,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
       <Description/>
       <Synchronization_Info>
         <Synchronyze_with_Directory>false</Synchronyze_with_Directory>
-        <Synchronize_Directory_Path>Layout</Synchronize_Directory_Path>
+        <Synchronize_Directory_Path>..\_vip\Layout</Synchronize_Directory_Path>
       </Synchronization_Info>
       <Items_Data>
         <Type>Item</Type>
@@ -929,7 +928,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
         <Path>..\controls\Layout\subpanel (tsc).vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>E84B854DC3A684D716A8D69F25DE281A</GUID>
+      <GUID>2C9BDFE806BA2C92ACB2E1B30B8C6295</GUID>
     </Controls_Palette_Data>
     <Controls_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -948,7 +947,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
       <Description/>
       <Synchronization_Info>
         <Synchronyze_with_Directory>false</Synchronyze_with_Directory>
-        <Synchronize_Directory_Path>List, Table &amp; Tree</Synchronize_Directory_Path>
+        <Synchronize_Directory_Path>..\_vip\List, Table &amp; Tree</Synchronize_Directory_Path>
       </Synchronization_Info>
       <Items_Data>
         <Type>Item</Type>
@@ -1006,7 +1005,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
         <Path>..\controls\List, Table &amp; Tree\Tree control (tsc).ctl</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>DE8DA7EC160B8D063135F1068D681B61</GUID>
+      <GUID>7FDFD121BB27FDFD6D9D8D59B8EEE5D7</GUID>
     </Controls_Palette_Data>
     <Controls_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -1025,7 +1024,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
       <Description/>
       <Synchronization_Info>
         <Synchronyze_with_Directory>false</Synchronyze_with_Directory>
-        <Synchronize_Directory_Path>Numeric</Synchronize_Directory_Path>
+        <Synchronize_Directory_Path>..\_vip\Numeric</Synchronize_Directory_Path>
       </Synchronization_Info>
       <Items_Data>
         <Type>Item</Type>
@@ -1114,20 +1113,6 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
       <Items_Data>
         <Type>Item</Type>
         <Sub_Palette_Index>-1</Sub_Palette_Index>
-        <NameSub_Menu_Name>horiztonal slide (tsc).ctl</NameSub_Menu_Name>
-        <Short_Name/>
-        <is_Merge_VI>false</is_Merge_VI>
-        <Position>
-          <Row>3</Row>
-          <Column>1</Column>
-        </Position>
-        <Icon>00000000</Icon>
-        <Path>..\controls\Numeric\horiztonal slide (tsc).ctl</Path>
-        <VI_Title/>
-      </Items_Data>
-      <Items_Data>
-        <Type>Item</Type>
-        <Sub_Palette_Index>-1</Sub_Palette_Index>
         <NameSub_Menu_Name>round color box (tsc).ctl</NameSub_Menu_Name>
         <Short_Name/>
         <is_Merge_VI>false</is_Merge_VI>
@@ -1139,7 +1124,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
         <Path>..\controls\Numeric\round color box (tsc).ctl</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>B069A218F196A6C0BBDD2EEEAFC2B921</GUID>
+      <GUID>CCBF5DC77DE6C04A437A133FF6B124ED</GUID>
     </Controls_Palette_Data>
     <Controls_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -1158,7 +1143,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
       <Description/>
       <Synchronization_Info>
         <Synchronyze_with_Directory>false</Synchronyze_with_Directory>
-        <Synchronize_Directory_Path>Ring &amp; Enum</Synchronize_Directory_Path>
+        <Synchronize_Directory_Path>..\_vip\Ring &amp; Enum</Synchronize_Directory_Path>
       </Synchronization_Info>
       <Items_Data>
         <Type>Item</Type>
@@ -1216,7 +1201,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
         <Path>..\controls\Ring &amp; Enum\pict ring (tsc).ctl</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>6F21F1248D87252412B90013E42B87BE</GUID>
+      <GUID>C52401E49C1822D108EB8D228E8B1EC2</GUID>
     </Controls_Palette_Data>
     <Controls_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -1235,7 +1220,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
       <Description/>
       <Synchronization_Info>
         <Synchronyze_with_Directory>false</Synchronyze_with_Directory>
-        <Synchronize_Directory_Path>String &amp; Path</Synchronize_Directory_Path>
+        <Synchronize_Directory_Path>..\_vip\String &amp; Path</Synchronize_Directory_Path>
       </Synchronization_Info>
       <Items_Data>
         <Type>Item</Type>
@@ -1321,7 +1306,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
         <Path>..\controls\String &amp; Path\combo box (tsc).ctl</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>0993B56A8E7ED86B8FE3B9A37ACD49FE</GUID>
+      <GUID>0921010CA3DE440320FEB69900973607</GUID>
     </Controls_Palette_Data>
     <Controls_Palette_Data>
       <Parent_Palette_Index>1</Parent_Palette_Index>
@@ -1340,7 +1325,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
       <Description/>
       <Synchronization_Info>
         <Synchronyze_with_Directory>false</Synchronyze_with_Directory>
-        <Synchronize_Directory_Path>Boolean\Common-Buttons</Synchronize_Directory_Path>
+        <Synchronize_Directory_Path>..\_vip\Boolean\Common-Buttons</Synchronize_Directory_Path>
       </Synchronization_Info>
       <Items_Data>
         <Type>Item</Type>
@@ -1706,7 +1691,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
         <Path>..\controls\Boolean\Common-Buttons\zoom--common.ctl</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>817C5140DE33395C8C233298E32E9848</GUID>
+      <GUID>E49327287EBC506CCB99EA830EBF3F0B</GUID>
     </Controls_Palette_Data>
     <Controls_Palette_Data>
       <Parent_Palette_Index>1</Parent_Palette_Index>
@@ -1725,7 +1710,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
       <Description/>
       <Synchronization_Info>
         <Synchronyze_with_Directory>false</Synchronyze_with_Directory>
-        <Synchronize_Directory_Path>Boolean\Material-Types</Synchronize_Directory_Path>
+        <Synchronize_Directory_Path>..\_vip\Boolean\Material-Types</Synchronize_Directory_Path>
       </Synchronization_Info>
       <Items_Data>
         <Type>Item</Type>
@@ -1979,7 +1964,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
         <Path>..\controls\Boolean\Material-Types\tonal--text--rounded.ctl</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>B7BF6FA586467D2A8F7609D25606EF31</GUID>
+      <GUID>643925224501EE53F12236963DB5F890</GUID>
     </Controls_Palette_Data>
     <Controls_Palette_Data>
       <Parent_Palette_Index>1</Parent_Palette_Index>
@@ -1998,7 +1983,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
       <Description/>
       <Synchronization_Info>
         <Synchronyze_with_Directory>false</Synchronyze_with_Directory>
-        <Synchronize_Directory_Path>Boolean\Token-Dark</Synchronize_Directory_Path>
+        <Synchronize_Directory_Path>..\_vip\Boolean\Token-Dark</Synchronize_Directory_Path>
       </Synchronization_Info>
       <Items_Data>
         <Type>Item</Type>
@@ -6424,7 +6409,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
         <Path>..\controls\Boolean\Token-Dark\zoom_out-dark.ctl</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>918062CFF2DDF0B1588FEA1DC791743E</GUID>
+      <GUID>D6B86FE6061017C07935BD1D6400E255</GUID>
     </Controls_Palette_Data>
     <Controls_Palette_Data>
       <Parent_Palette_Index>1</Parent_Palette_Index>
@@ -6443,7 +6428,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
       <Description/>
       <Synchronization_Info>
         <Synchronyze_with_Directory>false</Synchronyze_with_Directory>
-        <Synchronize_Directory_Path>Boolean\Token-Light</Synchronize_Directory_Path>
+        <Synchronize_Directory_Path>..\_vip\Boolean\Token-Light</Synchronize_Directory_Path>
       </Synchronization_Info>
       <Items_Data>
         <Type>Item</Type>
@@ -10869,7 +10854,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
         <Path>..\controls\Boolean\Token-Light\zoom_out-light.ctl</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>D485A28CC2540F09B7E0F4E8E1ED2F8E</GUID>
+      <GUID>7D51E5FC750E264B025AEFE02CF766EB</GUID>
     </Controls_Palette_Data>
     <Controls_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -10888,7 +10873,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
       <Description/>
       <Synchronization_Info>
         <Synchronyze_with_Directory>true</Synchronyze_with_Directory>
-        <Synchronize_Directory_Path>Decorations</Synchronize_Directory_Path>
+        <Synchronize_Directory_Path>..\_vip\Decorations</Synchronize_Directory_Path>
       </Synchronization_Info>
       <Items_Data>
         <Type>Item</Type>
@@ -10988,7 +10973,7 @@ This toolkit can be connected with the TSC Material Toolkit (https://github.com/
         <Path>..\controls\Decorations\logo full name (tsc).vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>230DCA5130B88FE7ED714F4B04771300</GUID>
+      <GUID>87400FBF426CD1FAD42B46E4EDB7B17F</GUID>
     </Controls_Palette_Data>
   </Library_Palette_Definition>
 </VI_Package_Builder_Settings>
