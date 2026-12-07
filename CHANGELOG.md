@@ -15,6 +15,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 - animated buttons
 
+## [2.2.0] - 2026.12.08
+### Added
+- Added sizes for the checkbox control to give more variability
+
+### Changed
+- Made UI updates to string and path types
+- Made updates to the plot types with checkbox coloring
+
+### Fixed
+- Made palette icons for the material theme button choices
+
 ## [2.1.0] - 2026.03.19
 ### Fixed
 - Addressed the plot visibility checkbox; also had an issue with removing the actual check from the box from old compatibility
