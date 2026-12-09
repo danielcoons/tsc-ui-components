@@ -1,5 +1,8 @@
+# Metadata
 *.aliases
 *.lvlps
+.cache/
+*.UserState
 
-//Folders
-temp
+# Location of the vip builds
+/dist
